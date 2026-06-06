@@ -1,10 +1,11 @@
 package ru.yandex.practicum.catsgram.model;
 
-import lombok.Data;
+import lombok.*;
 
 import java.time.Instant;
 
 @Data
+@EqualsAndHashCode(of = { "email" })
 public class User {
 
     private Long id; //уникальный идентификатор пользователя

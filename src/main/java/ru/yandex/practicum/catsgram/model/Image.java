@@ -1,8 +1,11 @@
 package ru.yandex.practicum.catsgram.model;
 
 import lombok.Data;
+import lombok.EqualsAndHashCode;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @Data
+@EqualsAndHashCode(of = { "id" })
 public class Image {
 
     private Long id; //уникальный идентификатор изображения
